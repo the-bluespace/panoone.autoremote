@@ -1,0 +1,50 @@
+{
+  "manifestVersion": 1,
+  "version": "0.1.0",
+  "publisher": "panoone",
+  "license": "LicenseRef-PanoOne",
+  "engines": {
+    "panoone": ">=0.7.0-0 <2.0.0",
+    "pluginApi": "~0.1.0"
+  },
+  "platforms": [
+    "any"
+  ],
+  "id": "panoone.autoremote",
+  "displayName": {
+    "en": "AutoRemote",
+    "zh-CN": "AutoRemote",
+    "es": "AutoRemote",
+    "ja": "AutoRemote"
+  },
+  "description": {
+    "en": "Move downloaded images to an SSH server after verifying their SHA-256.",
+    "zh-CN": "下载期间将图片写入 SSH 服务器的任务子目录，逐张校验后释放本地缓存。",
+    "es": "Transfiere las imágenes por SSH y comprueba su SHA-256.",
+    "ja": "画像を SSH で転送し、SHA-256 を検証します。"
+  },
+  "runtime": {
+    "type": "node",
+    "entry": "main.mjs"
+  },
+  "activation": [],
+  "permissions": {
+    "filesystem": "scoped",
+    "exec": {
+      "native": true
+    },
+    "network": {
+      "mode": "direct",
+      "hosts": []
+    }
+  },
+  "contributes": {
+    "settings": "settings.json"
+  },
+  "files": {
+    "main.mjs": "a4ea1c44ece4315cb65f00dacc5a4564dbff522e759cdb9dba336b09273216b6",
+    "receiver.py": "6953ec8ee8eb9b48bb05763b04bac6fbf22e42a1245bb811e2fc41e63d388a4c",
+    "settings.json": "60bef9e7d75ccc3c5f4c7f9ea712110ef889457d7d563d691316e362d7421f97",
+    "transfer.mjs": "8923b72df579ff5c975ab8a60d9d144596ce06a5419034fc0632d048a6020846"
+  }
+}

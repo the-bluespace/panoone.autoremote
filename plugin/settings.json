@@ -1,0 +1,37 @@
+{
+  "id": "autoremote",
+  "title": {
+    "en": "AutoRemote",
+    "zh-CN": "AutoRemote",
+    "es": "AutoRemote",
+    "ja": "AutoRemote"
+  },
+  "schema": {
+    "type": "object",
+    "properties": {
+      "enabled": {
+        "type": "boolean",
+        "default": false,
+        "title": "自动转存 / Enable AutoRemote"
+      },
+      "host": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9][A-Za-z0-9_.@-]*$",
+        "title": "SSH 主机别名 / SSH host",
+        "description": "使用本机 SSH 配置，例如 lthpc-v6。"
+      },
+      "remoteRoot": {
+        "type": "string",
+        "pattern": "^/[^\\u0000-\\u001f]*$",
+        "title": "远端根目录 / Remote directory",
+        "description": "任务名将成为远端子目录，例如 Tokyo/part24。"
+      },
+      "cacheRoot": {
+        "type": "string",
+        "minLength": 1,
+        "title": "本地缓存目录 / Local cache",
+        "description": "AutoRemote 在所选目录内为每个新任务建立独立缓存。"
+      }
+    }
+  }
+}
